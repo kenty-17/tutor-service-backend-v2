@@ -109,4 +109,9 @@ def import_reschedules():
             session.commit()
 
 if __name__ == "__main__":
+    import_parents()
+    import_services()
+    import_students()
+    import_lessons()
+    import_payments()
     import_reschedules()
